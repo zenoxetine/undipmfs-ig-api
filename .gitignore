@@ -1,0 +1,10 @@
+.env
+.venv/
+__pycache__/
+*.key
+*.pem
+daily.json
+history.csv
+*.pdf
+*.docx
+.DS_Store
